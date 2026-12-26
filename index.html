@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Wedding of Laiba Sattar and Muhammad Naimatullah Khan, Friday 22 January 2027, Jinnah Lawn, Karachi">
+<meta name="description" content="Wedding of Laiba Sattar and Muhammad Naimatullah Khan, Saturday 23 January 2027, Jinnah Lawn, Karachi">
 <meta property="og:title" content="Laiba & Naimatullah">
 <meta property="og:description" content="You are invited to the wedding ceremony. Tap to open the invitation.">
 <meta property="og:image" content="icons/icon-512.png">
@@ -217,6 +217,8 @@
   .scratch-under { padding: 20px 10px 20px; border-radius: 14px; background: linear-gradient(180deg, #fffdf8, #f6ecd8); border: 1px solid rgba(180,138,60,.35); }
   .datebar { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; }
   .datebar .side { font-family: var(--serif); font-size: .82rem; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--ink); padding: 0 6px; }
+  .contact { margin-top: 10px; font-size: .82rem; letter-spacing: .06em; color: var(--ink); }
+  .contact a { color: var(--henna); text-decoration: none; font-weight: 600; }
   #ev-time { font-size: .74rem; letter-spacing: .1em; line-height: 1.8; white-space: nowrap; }
   #ev-time span { color: var(--gold); }
   .datebar .mid { padding: 0 14px; border-left: 1px solid var(--gold); border-right: 1px solid var(--gold); }
@@ -327,7 +329,7 @@
           <div class="border"></div>
           <div class="small" data-i18n="scrollTitle">The Wedding Of</div>
           <div class="gold">L &amp; N</div>
-          <div class="small" data-i18n="scrollLine">Friday, 22 January 2027</div>
+          <div class="small" data-i18n="scrollLine">Saturday, 23 January 2027</div>
           <div class="seal" id="seal"><span>L N</span></div>
         </div>
       </div>
@@ -520,6 +522,7 @@
               <div class="venue script" id="ev-venue"></div>
             </div>
             <div class="address" id="ev-address"></div>
+            <div class="contact"><span data-i18n="contact">Contact</span>: Zohaib Sattar Khan &middot; <a href="tel:+923472358322">+92 347 2358322</a></div>
           </div>
           <canvas id="scratch" aria-label="Scratch to reveal the date and venue"></canvas>
         </div>
@@ -606,8 +609,8 @@
   /* ---- Edit these details ---- */
   const EVENT = {
     title: "Wedding of Laiba & Naimatullah",
-    start: "2027-01-22T20:00:00+05:00",   // 22 January 2027, 8:00 PM
-    end:   "2027-01-23T00:00:00+05:00",
+    start: "2027-01-23T20:00:00+05:00",   // 23 January 2027, 8:00 PM
+    end:   "2027-01-24T00:00:00+05:00",
     venue: "Jinnah Lawn",
     address: "M.A. Jinnah Road, Saddar, Karachi",
     mapQuery: "Jinnah Lawn, M.A Jinnah Rd, Saddar Karachi, Karachi City, Sindh",
@@ -618,7 +621,7 @@
   const I18N = {
     invited: ["You are invited", "آپ مدعو ہیں"],
     scrollTitle: ["The Wedding Of", "شادی کی تقریب"],
-    scrollLine: ["Friday, 22 January 2027", "جمعہ، 22 جنوری 2027"],
+    scrollLine: ["Saturday, 23 January 2027", "ہفتہ، 23 جنوری 2027"],
     pull: ["Pull down to unroll, or tap", "کھولنے کے لیے نیچے کھینچیں یا ٹیپ کریں"],
     lanternHint: ["Tap the lanterns to light up the card", "کارڈ روشن کرنے کے لیے لالٹینوں پر ٹیپ کریں"],
     shakeHint: ["Shake your phone to shower petals", "پھول برسانے کے لیے فون ہلائیں"],
@@ -641,6 +644,7 @@
     baraat: ["Wedding", "شادی"],
     scratch: ["Scratch the gold card to reveal the date and venue", "تاریخ اور مقام دیکھنے کے لیے سنہری کارڈ کو کھرچیں"],
     saved: ["Save the date. We would love to see you there.", "تاریخ یاد رکھیں۔ آپ کی آمد ہمارے لیے باعثِ مسرت ہوگی۔"],
+    contact: ["Contact", "رابطہ"],
     days: ["Days", "دن"], hours: ["Hours", "گھنٹے"], mins: ["Mins", "منٹ"], secs: ["Secs", "سیکنڈ"],
     done: ["The day is here. Welcome!", "وہ دن آ گیا۔ خوش آمدید!"],
     dua: ["Send a dua for the couple", "جوڑے کے لیے دعا بھیجیں"],

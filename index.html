@@ -308,6 +308,34 @@
     .paper.animate, #cover, .flip .inner, .sec { transition-duration: .01s; transition-delay: 0s; }
     .card, .name.script, body::before, #scene .layer { transform: none !important; }
   }
+
+  /* ---------- Maroon & gold theme ---------- */
+  :root { --ivory: #3a0d18; --parchment: #5a1424; --champagne: #4d1021; --sand: #5a1424; --sand-deep: #3a0d18; --gold: #e6c87a; --gold-light: #f3dc9a; --gold-pale: #e9cf86; --henna: #e9cf86; --henna-deep: #fff1c2; --ink: #f3e6c8; --shadow: 0 24px 60px rgba(0,0,0,.5); color-scheme: dark; }
+  body::before { background: radial-gradient(70% 45% at 50% 0%, #5a1424, transparent 70%), radial-gradient(50% 40% at 0% 100%, #5a1424, transparent 70%), radial-gradient(50% 40% at 100% 100%, #5a1424, transparent 70%), linear-gradient(180deg, #5a1424, #2a080f); }
+  #cover { background: radial-gradient(80% 60% at 50% 40%, rgba(110,30,50,.9), transparent 70%), linear-gradient(180deg, #5a1424, #2a080f); }
+  .cover-inner .label, .tap-hint { color: #e9cf86; }
+  .paper { background: repeating-linear-gradient(0deg, rgba(180,138,60,.05) 0 1px, transparent 1px 7px), radial-gradient(120% 60% at 50% 0%, rgba(70,48,27,.14), transparent 60%), radial-gradient(120% 60% at 50% 100%, rgba(70,48,27,.14), transparent 60%), linear-gradient(90deg, #efe2cc, #fdf9f2 12%, #fdf9f2 88%, #efe2cc); }
+  .paper-inner, .paper-inner .label { color: #6b4a2b; }
+  .paper-inner .gold { color: #8a5f1e; }
+  #scene { mix-blend-mode: screen; opacity: .6; }
+  #scene .mosque-art { filter: sepia(1) saturate(1.5) brightness(1.1) contrast(1.05); }
+  .card { background: rgba(84,18,34,.94); }
+  .sheen { background: radial-gradient(45% 35% at calc(50% + var(--tx) * 50%) calc(30% + var(--ty) * 40%), rgba(255,255,255,.08), transparent 70%); }
+  .hosts, .ceremony, .name.script { color: #e9cf86; text-shadow: 0 2px 8px rgba(0,0,0,.45); }
+  .lead, .label, .blessing, .datebar .side, .contact, .scratch-under .address { color: #f3e6c8; }
+  .label.sof, .amp .label, .scratch-caption, .closing .script { color: #d9c9a3; }
+  .contact a, .datebar .month, .datebar .year, .side.times span, .side span { color: #e6c87a; }
+  .datebar .day { color: #fff1c2; }
+  .scratch-under, .dua-btn { background: linear-gradient(180deg, #6b1a2e, #4d1021); border-color: rgba(230,200,122,.45); color: #e9cf86; }
+  .scratch-under .venue { color: #e9cf86; }
+  .fc { color: #fff1c2; }
+  .fc > div { background: #6b1a2e; border-color: rgba(230,200,122,.45); }
+  .fc .down, .fc .flip-down { background: #4d1021; }
+  .btn { background: rgba(84,18,34,.7); color: #e9cf86; border-color: #e6c87a; }
+  .btn.primary, .event-badge { color: #3a2510; }
+  .music, .lang { background: rgba(84,18,34,.92); color: #e9cf86; border-color: #e6c87a; box-shadow: 0 6px 16px rgba(0,0,0,.4); }
+  .toast { background: #e9cf86; color: #3a0d18; }
+  .pearls, .divider { filter: brightness(1.1); }
 </style>
 </head>
 <body>
@@ -342,7 +370,7 @@
 
 <main id="invite" hidden>
   <div id="scene" aria-hidden="true">
-    <img class="mosque-art" src="mosque.jpg" alt="">
+    <img class="mosque-art" src="mosque.png" alt="">
   </div>
 
   <div class="card-wrap">
@@ -524,7 +552,7 @@
               <div class="venue script" id="ev-venue"></div>
             </div>
             <div class="address" id="ev-address"></div>
-            <div class="contact"><div>Zohaib <a href="tel:+923472358322">+92 347 2358322</a></div><div>Humair <a href="tel:+923399199099">+92 339 9199099</a></div></div>
+            <div class="contact"><div>Zohaib Sattar <a href="tel:+923472358322">+92 347 2358322</a></div><div>Humair Sattar <a href="tel:+923399199099">+92 339 9199099</a></div></div>
           </div>
           <canvas id="scratch" aria-label="Scratch to reveal the date and venue"></canvas>
         </div>
@@ -1122,5 +1150,4 @@
 <script>
   if ("serviceWorker" in navigator && location.protocol === "https:") addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
 </script>
-</body>
-</html>
+</body></html>

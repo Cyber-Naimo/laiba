@@ -183,6 +183,7 @@
   .bis-wrap.write::after { content: ""; position: absolute; top: 50%; margin-top: -6px; width: 12px; height: 12px; border-radius: 50%; background: radial-gradient(circle, #fff3c4, rgba(216,181,111,0) 70%); box-shadow: 0 0 14px 5px rgba(216,181,111,.8); animation: pen 2.4s cubic-bezier(.3,.6,.4,1) .3s both; pointer-events: none; }
   @keyframes pen { from { left: 100%; opacity: 1; } 85% { opacity: 1; } to { left: 0; opacity: 0; } }
   .pearls { height: 10px; margin: 4px auto 14px; width: 56%; background: radial-gradient(circle at 50% 50%, #fffdf7 0 28%, #e6d9c3 45%, transparent 52%) 0 0 / 10px 10px repeat-x; filter: drop-shadow(0 1px 1px rgba(70,48,27,.3)); }
+  .hosts { font-family: var(--caps); font-weight: 700; font-size: 1.25rem; letter-spacing: .1em; color: #8a5f1e; margin-top: 12px; }
   .lead { font-size: 1.08rem; max-width: 34ch; margin: 8px auto 0; line-height: 1.55; color: var(--ink); }
   .ceremony { font-size: clamp(3.6rem, 15vw, 4.4rem); line-height: .95; margin: 6px 0 2px; color: #8a5f1e; }
   .guest { margin: 18px auto 0; font-size: 1.08rem; }
@@ -485,7 +486,8 @@
         <div class="bis-wrap" id="bis-wrap"><div class="bismillah" id="bismillah">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</div></div>
         <div class="pearls" aria-hidden="true"></div>
         <p class="lead" data-i18n="lead1">With the blessings of Allah<br>and the love of our families</p>
-        <p class="lead" style="margin-top:10px" data-i18n="lead2">Mr. &amp; Mrs. Muhammad Sattar<br>cordially invite you to the</p>
+        <div class="hosts" data-i18n="hosts">Mr. &amp; Mrs. Muhammad Sattar</div>
+        <p class="lead" style="margin-top:2px" data-i18n="lead2">cordially invite you to the</p>
         <div class="ceremony script" data-i18n="ceremony">Wedding Ceremony</div>
         <div class="label" data-i18n="beloved">of their beloved daughter</div>
         <p class="shake-hint" id="shake-hint" data-i18n="shakeHint" hidden>Shake your phone to shower petals</p>
@@ -522,7 +524,7 @@
               <div class="venue script" id="ev-venue"></div>
             </div>
             <div class="address" id="ev-address"></div>
-            <div class="contact"><span data-i18n="contact">Contact</span>: Zohaib Sattar Khan &middot; <a href="tel:+923472358322">+92 347 2358322</a></div>
+            <div class="contact"><div>Zohaib Sattar Khan &middot; <a href="tel:+923472358322">+92 347 2358322</a></div><div>Humair Sattar Khan &middot; <a href="tel:+923399199099">+92 339 9199099</a></div></div>
           </div>
           <canvas id="scratch" aria-label="Scratch to reveal the date and venue"></canvas>
         </div>
@@ -629,7 +631,8 @@
     todayLine: ["The Baraat is tonight", "بارات آج رات ہے"],
     directions: ["Get directions", "راستہ دیکھیں"],
     lead1: ["With the blessings of Allah<br>and the love of our families", "اللہ کے فضل و کرم<br>اور خاندانوں کی محبت کے ساتھ"],
-    lead2: ["Mr. &amp; Mrs. Muhammad Sattar<br>cordially invite you to the", "جناب و بیگم محمد ستار<br>آپ کو شرکت کی دعوت دیتے ہیں"],
+    hosts: ["Mr. &amp; Mrs. Muhammad Sattar", "جناب و بیگم محمد ستار"],
+    lead2: ["cordially invite you to the", "آپ کو شرکت کی دعوت دیتے ہیں"],
     ceremony: ["Wedding Ceremony", "تقریبِ شادی"],
     beloved: ["of their beloved daughter", "اپنی پیاری بیٹی"],
     dear: ["Dear", "محترم"], guest: ["Guest", "مہمان"], with: ["with", "کے ساتھ"], sof: ["S/O. M Afzal Khan", "ولد ایم افضل خان"],
